@@ -1,0 +1,30 @@
+{
+  "name": "tactile-atelier",
+  "version": "0.1.0",
+  "description": "Dual-tactile light and dark themes showcasing sharp/flat/square drafting (Draft) and round/raised/round sculpted surfaces (Pebble).",
+  "author": {
+    "name": "fulin",
+    "url": "https://github.com/dijkstraplus-ux"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/dijkstraplus-ux/tactile-atelier",
+  "repository": "https://github.com/dijkstraplus-ux/tactile-atelier",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Tactile Atelier",
+      "displayNameZh": "质感工坊",
+      "descriptionZh": "基于新版主题质感参数打造的双质感浅深色主题集：印稿（锐角 · 扁平 · 方形气泡）与柔石（圆角 · 浮层 · 圆形气泡），共 4 套零权限主题。",
+      "icon": "pro.mira/icon.png",
+      "cover": "pro.mira/cover.png",
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/draft-day.json",
+          "pro.mira/themes/draft-night.json",
+          "pro.mira/themes/pebble-day.json",
+          "pro.mira/themes/pebble-night.json"
+        ]
+      }
+    }
+  }
+}
